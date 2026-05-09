@@ -80,25 +80,18 @@ section img{
     margin: 0 auto;
 }
 
+/*estilo tablets*/
 @media(max-width: 768px){
     header img{
         margin: 65px 0 0 60px;
     }
 
-    /*h1{
-        margin: 171px 0 0 60px;
-    }*/
-
     p{
         width: 648px;
-        /*margin: 0 60px 0 0;*/
-    }
-
-    a{
-
     }
 }
 
+/*estilo celulares*/
 @media(max-width: 450px){
     header img{
         margin: 32px 0 0 16px;
